@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Livvic", sans-serif;
+}
+
+.header__pc {
+    background-color: #014E56;
+    padding: 73px 0 120px 0;
+}
+
+.container {
+    width: 1110px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__left h1 {
+    color: white;
+    font-size: 44px;
+}
+
+.nav__right {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.nav__right ul {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: 20px;
+}
+
+.nav__right ul li a {
+    color: white;
+    font-size: 28px;
+}
+
+nav img {
+    display: none;
+}
+
+.nav__right button {
+    color: white;
+    font-size: 28px;
+    border: 2px solid white;
+    background-color: transparent;
+    border-radius: 24px;
+    padding: 12px 33px;
+    transition: 0.5s;
+}
+
+.nav__right button:hover {
+    background-color: white;
+    color: #014E56;
+    transition: 0.5s;
+}
+
+.header__bottom {
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.header__bottom__left h2 {
+    width: 350px;
+    color: white;
+    font-size: 64px;
+}
+
+.header__bottom__right p {
+    width: 730px;
+    color: white;
+    font-size: 18px;
+    margin-top: 80px;
+}
+
+main {
+    background-color: #004047;
+}
+
+.section1 {
+    padding-bottom: 150px;
+}
+
+.section1 h3 {
+    text-align: center;
+    font-size: 48px;
+    color: white;
+    padding-top: 70px;
+}
+
+.section1__menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.section1__menu__in {
+    width: 350px;
+    background-color: #012F34;
+    margin-top: 70px;
+    text-align: center;
+    padding: 32px 24px 53px 24px;
+    position: relative;
+}
+
+.section1__menu__in h5 {
+    color: #79C8C7;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.section1__menu__in p {
+    color: white;
+    font-size: 15px;
+    margin-top: 3px;
+}
+
+.section1__menu__in .div {
+    position: absolute;
+    left: 150px;
+    bottom: -30px;
+    width: 56px;
+    border-radius: 1010px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F67E7E;
+    color: #012F34;
+    padding: 20px;
+}
+
+.section2 {
+    padding: 113px 0;
+    background-color: #012F34;
+}
+
+.section2 h2 {
+    font-size: 48px;
+    color: white;
+    text-align: center;
+}
+
+.section2__in {
+    margin-top: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.section3 {
+    background-color: #F67E7E;
+    padding: 76px 0;
+}
+
+.section3 .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section3 .container h2 {
+    font-size: 48px;
+    color: #012F34;
+}
+
+.section3 .container button {
+    background-color: transparent;
+    padding: 12px 33px;
+    border: 2px solid #012F34;
+    border-radius: 24px;
+    transition: 0.5s;
+    color: #012F34;
+    font-size: 18px;
+}
+
+.section2__in__tablet {
+    display: none;
+}
+
+.section3 .container button:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+    border: 2px solid white;
+}
+
+footer {
+    padding: 48px;
+    background-color: #002529;
+}
+
+footer .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer__left h3 {
+    color: white;
+    font-size: 44px;
+}
+
+@media (max-width:1100px) {
+    .container {
+        width: 100%;
+        padding: 0 40px;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .header__bottom {
+        margin-top: 112px;
+        display: block;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header__bottom__left {
+        display: flex;
+        align-self: center;
+        justify-content: center;
+    }
+
+    .header__bottom__right {
+        display: flex;
+        align-self: center;
+        justify-content: center;
+        font-size: 15px;
+    }
+
+    .section1 h3 {
+        font-size: 32px;
+        padding-top: 100px;
+    }
+
+    .section1__menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 11px;
+    }
+
+    .section1__menu__in {
+        width: 280px;
+        margin-top: 48px;
+        text-align: center;
+        padding: 32px 24px 53px 24px;
+        position: relative;
+    }
+
+    .section1__menu__in .div {
+        position: absolute;
+        left: 112px;
+        bottom: -30px;
+        width: 56px;
+        border-radius: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #F67E7E;
+        color: #012F34;
+        padding: 20px;
+    }
+
+    .section2 {
+        background-color: #004047;
+    }
+
+    .section2 h2 {
+        font-size: 32px;
+        margin-top: 100px;
+    }
+
+    .section2__in {
+        display: none;
+    }
+
+    .section2__in__tablet {
+        margin-top: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .section3 {
+        padding: 84px 50px;
+    }
+
+    .section3 .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .section3 .container h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width:720px) {
+    .container {
+        padding: 0 24px;
+    }
+
+    nav img {
+        display: block;
+    }
+
+    nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .nav__right {
+        display: none;
+    }
+
+    .header__bottom {
+        margin-top: 80px;
+        display: block;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header__bottom__left {
+        display: flex;
+        align-self: center;
+        justify-content: center;
+    }
+
+    .header__bottom__left h2 {
+        font-size: 40px;
+    }
+
+    .header__bottom__right {
+        display: flex;
+        align-self: center;
+        justify-content: center;
+        font-size: 15px;
+        margin-top: -46px;
+    }
+
+    .section1 {
+        padding: 88px 0 112px 0;
+    }
+
+    .section1 h3 {
+        font-size: 32px;
+        padding-top: 100px;
+    }
+
+    .section1__menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .section1__menu__in {
+        width: 327px;
+        margin-top: 48px;
+        text-align: center;
+        padding: 32px 24px 53px 24px;
+        position: relative;
+    }
+
+    .section1__menu__in .div {
+        position: absolute;
+        left: 139px;
+        bottom: -30px;
+        width: 56px;
+        border-radius: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #F67E7E;
+        color: #012F34;
+        padding: 20px;
+    }
+
+    .section2 {
+        background-color: #002529;
+    }
+
+    .section2 h2 {
+        font-size: 32px;
+        margin-top: 72px;
+    }
+
+    .section2__in {
+        margin-top: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    .section2__in__tablet {
+        display: none;
+    }
+
+    .section3 {
+        padding: 83px 24px;
+    }
+
+    .section3 .container {
+        display: block;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .section3 .container h2 {
+        font-size: 32px;
+        margin-bottom: 24px;
+    }
+
+    footer .container {
+        display: block;
+        text-align: center;
+    }
+
+    .footer__left {
+        margin-bottom: 25px;
+    }
+}
